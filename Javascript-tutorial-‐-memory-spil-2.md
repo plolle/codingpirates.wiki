@@ -40,6 +40,7 @@ I **`script.js`** skal vi tilføje og opdatere nogle variabler og funktioner:
 
 **Opdater `checkForMatch`funktionen**:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/8a4320d5-5b68-4aee-af09-c3009ff046f4/f0c1ce7a-077f-4178-aa9b-24705395a351/Untitled.png)
+![image](https://github.com/plolle/codingpirates/assets/121482571/e397241d-4e41-4465-a27f-b5852b1b6000)
+
 
 Med disse ændringer vil spillet nu vise antallet af forsøg og antallet af fundne kortpar under spillebrættet. Dette giver en mere informativ og interaktiv brugeroplevelse. Husk at teste ændringerne for at sikre, at de fungerer som forventet.
