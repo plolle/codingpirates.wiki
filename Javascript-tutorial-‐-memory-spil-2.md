@@ -2,7 +2,8 @@
 
 Tilføj en `div` som kan vise antal forsøg og hvor mange man har fundet (linje 11-14) 
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/8a4320d5-5b68-4aee-af09-c3009ff046f4/dd62f3ee-aa2b-41a9-b7f3-e69bb2286f88/Untitled.png)
+![image](https://github.com/plolle/codingpirates/assets/121482571/257257ac-5e7f-4a35-a5e5-5a9534f1fd4e)
+
 
 ### 2. Opdater CSS
 
