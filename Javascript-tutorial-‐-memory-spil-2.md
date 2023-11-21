@@ -19,9 +19,9 @@ Vi skal også have opdateret css for `body`, for at få vist info-kassen under s
 
 Opdater også style for kortene:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/8a4320d5-5b68-4aee-af09-c3009ff046f4/3767c201-5936-484d-bd4e-b2eb664469a6/Untitled.png)
+![image](https://github.com/plolle/codingpirates/assets/121482571/b1b54726-7597-4481-a8a3-9548fac05ebf)
 
-[]()
+
 
 ### **Trin 3: Opdater JavaScript**
 
