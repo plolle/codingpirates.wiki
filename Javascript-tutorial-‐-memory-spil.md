@@ -1,5 +1,4 @@
 Færdigt spil: https://replit.com/@plolle/Memory-spil
-Avanceret udgave: https://replit.com/@plolle/Memory-spil-2
 
 Opret ny Repl. Vælg HTML, CSS, JS og giv den et navn - f.eks. Memory spil
 
@@ -9,52 +8,13 @@ Opret ny Repl. Vælg HTML, CSS, JS og giv den et navn - f.eks. Memory spil
 
 I `**index.html**`:
 
-```html
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Memory Spil</title>
-    <link rel="stylesheet" type="text/css" href="style.css">
-</head>
-<body>
-    <div id="game-board" class="game-board"></div>
-    <script src="script.js"></script>
-</body>
-</html>
-```
+![image](https://github.com/plolle/codingpirates/assets/121482571/fcc8be4f-f14b-4cf4-9147-678b7376fa88)
 
 ### **Trin 2: CSS-styling**
 
 I **`style.css`**:
 
-```css
-body {
-    font-family: Arial, sans-serif;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-    margin: 0;
-}
-
-.game-board {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 10px;
-    width: 60%;
-    max-width: 600px;
-}
-
-.card {
-    background-color: #f0f0f0;
-    border: 1px solid #ddd;
-    border-radius: 10px;
-    padding: 20px;
-    text-align: center;
-    font-size: 2em;
-    cursor: pointer;
-}
-```
+![image](https://github.com/plolle/codingpirates/assets/121482571/84637d56-c5a0-4342-aae8-9c36fcd7e585)
 
 ### **Trin 3: JavaScript-logik**
 
@@ -62,75 +22,32 @@ I **`script.js`**:
 
 **Definer kortene**: Vi starter med en simpel version, hvor hvert kort bare har et nummer.
 
-```jsx
-const cards = [1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8];
-```
+![image](https://github.com/plolle/codingpirates/assets/121482571/4b0ecffe-b635-4d71-a657-b8683af1421f)
+
 
 **Bland kortene**: For at spillet bliver sjovt, skal kortene blandes tilfældigt.
 
-```jsx
-function shuffle(array) {
-    array.sort(() => Math.random() - 0.5);
-}
+![image](https://github.com/plolle/codingpirates/assets/121482571/ccc66250-ef3a-4dee-92a5-55198e9c14b5)
 
-shuffle(cards);
-```
+
 
 **Opret kortene på brættet**:
 
-```jsx
-function createBoard() {
-    const board = document.getElementById('game-board');
-    for (let i = 0; i < cards.length; i++) {
-        const card = document.createElement('div');
-        card.classList.add('card');
-        card.setAttribute('data-id', i);
-        card.addEventListener('click', flipCard);
-        board.appendChild(card);
-    }
-}
+![image](https://github.com/plolle/codingpirates/assets/121482571/a060c6a6-ac4b-4f3a-99d4-48e9db5367d4)
 
-createBoard();
-```
+
 
 **Håndter kortvending**:
 
-```jsx
-let cardChosen = [];
-let cardChosenId = [];
+![image](https://github.com/plolle/codingpirates/assets/121482571/64ad76b1-1457-41b9-9574-3749bf04b521)
 
-function flipCard() {
-    let cardId = this.getAttribute('data-id');
-    cardChosen.push(cards[cardId]);
-    cardChosenId.push(cardId);
-    this.innerHTML = cards[cardId];
-    if (cardChosen.length === 2) {
-        setTimeout(checkForMatch, 500);
-    }
-}
-```
+
 
 **Tjek for match**:
 
-```jsx
-function checkForMatch() {
-    const cards = document.querySelectorAll('.card');
-    const firstChoice = cardChosenId[0];
-    const secondChoice = cardChosenId[1];
+![image](https://github.com/plolle/codingpirates/assets/121482571/3d857118-547f-4df2-b8ca-6c9a1a1d3e2a)
 
-    if (cardChosen[0] === cardChosen[1]) {
-        alert('Du fandt et match!');
-        cards[firstChoice].style.visibility = 'hidden';
-        cards[secondChoice].style.visibility = 'hidden';
-    } else {
-        cards[firstChoice].innerHTML = '';
-        cards[secondChoice].innerHTML = '';
-    }
 
-    cardChosen = [];
-    cardChosenId = [];
-}
-```
 
 ### **Trin 4: Test og finjustering**
 
@@ -138,3 +55,5 @@ function checkForMatch() {
 2. **Finjuster**: Juster CSS eller JavaScript efter behov for at forbedre brugeroplevelsen.
 
 Dette giver en grundlæggende version af Memory-kortspillet. Du kan tilføje flere funktioner, som at holde styr på antal forsøg, vise billeder eller emojis i stedet for tal på kortene, eller tilføje en timer.
+
+Her er et eksempel på en lidt udvidet udgave: https://replit.com/@plolle/Memory-spil-2
