@@ -9,11 +9,13 @@ Tilføj en `div` som kan vise antal forsøg og hvor mange man har fundet (linje 
 
 I **`style.css`** tilføjer vi styling til den nye info-boks:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/8a4320d5-5b68-4aee-af09-c3009ff046f4/97ef7ba2-cbc4-4b33-bf9e-7ec172d3aa22/Untitled.png)
+![image](https://github.com/plolle/codingpirates/assets/121482571/c46b5153-dea2-4358-b600-2579dd4a7476)
+
 
 Vi skal også have opdateret css for `body`, for at få vist info-kassen under spillet i stedet for ved siden af.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/8a4320d5-5b68-4aee-af09-c3009ff046f4/2c6801a0-6ff4-4c09-913f-85b70583581b/Untitled.png)
+![image](https://github.com/plolle/codingpirates/assets/121482571/3fa600c6-368a-42b7-96e8-85a88e163575)
+
 
 Opdater også style for kortene:
 
