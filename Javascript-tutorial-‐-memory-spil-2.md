@@ -27,9 +27,16 @@ Opdater også style for kortene:
 
 I **`script.js`** skal vi tilføje og opdatere nogle variabler og funktioner:
 
+
+
+![image](https://github.com/plolle/codingpirates/assets/121482571/31a0910a-679b-48d8-a776-94cffc746e1d)
+
+
 **Tilføj variabler til at holde styr på forsøg og matches. Tilføj det i toppen af koden.**
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/8a4320d5-5b68-4aee-af09-c3009ff046f4/13aef491-0b94-42b0-86f5-3d1db192f721/Untitled.png)
+![image](https://github.com/plolle/codingpirates/assets/121482571/84834c22-63f5-4a08-9192-8c67abb42dae)
+
+
 
 **Opdater `checkForMatch`funktionen**:
 
