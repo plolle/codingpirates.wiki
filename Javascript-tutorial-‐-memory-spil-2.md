@@ -27,7 +27,7 @@ Opdater også style for kortene:
 
 I **`script.js`** skal vi tilføje og opdatere nogle variabler og funktioner:
 
-
+**Skift din array med cards ud med en række emojis**
 
 ![image](https://github.com/plolle/codingpirates/assets/121482571/31a0910a-679b-48d8-a776-94cffc746e1d)
 
