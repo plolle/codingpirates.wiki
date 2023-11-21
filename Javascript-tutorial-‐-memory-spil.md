@@ -3,7 +3,7 @@ Avanceret udgave: https://replit.com/@plolle/Memory-spil-2
 
 Opret ny Repl. Vælg HTML, CSS, JS og giv den et navn - f.eks. Memory spil
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/8a4320d5-5b68-4aee-af09-c3009ff046f4/8150a2f9-df13-4ed9-9f40-5eff97825383/Untitled.png)
+![image](https://github.com/plolle/codingpirates/assets/121482571/70d9b4b7-1fb9-4c8d-8ae6-f18746833a99)
 
 ### **Trin 1: HTML-struktur**
 
