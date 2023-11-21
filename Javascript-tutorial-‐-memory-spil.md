@@ -33,8 +33,7 @@ I **`script.js`**:
 
 **Opret kortene på brættet**:
 
-![image](https://github.com/plolle/codingpirates/assets/121482571/a060c6a6-ac4b-4f3a-99d4-48e9db5367d4)
-
+![image](https://github.com/plolle/codingpirates/assets/121482571/a64a66f4-c20c-47e4-8938-195a81ce92b3)
 
 
 **Håndter kortvending**:
